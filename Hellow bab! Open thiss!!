@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Valentine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Georgia', serif;
+      color: #5a1a1a;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px 30px;
+      border-radius: 20px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+
+    .question {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 25px;
+      color: #c0392b;
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>For You</h1>
+
+    <p>
+      Even if this is virtual, my feelings are real.
+      No matter where I am, no matter how far we are,
+      just know that you will always be in my heart.
+    </p>
+
+    <p>
+      Distance doesn’t change what I feel.
+      Time doesn’t weaken it.
+      I will always care for you, think of you,
+      and love you in my own quiet way.
+    </p>
+
+    <div class="question">
+      Will you be my Valentine<br>
+      on February 14th?
+    </div>
+
+    <p>
+      Always yours.
+    </p>
+  </div>
+</body>
+</html>
